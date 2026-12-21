@@ -1,0 +1,42 @@
+# GlobalMoney
+
+> Think Rich, Grow Rich. GlobalMoney is a free finance website by Vydra with money calculators, a scam checker, live market rates and simple beginner guides to earn, save and invest smarter.
+
+Important: GlobalMoney content is education only, not financial advice. No profit is guaranteed in any investment or crypto guide.
+
+## Main Pages
+- [GlobalMoney - Think Rich, Grow Rich](https://globalmoney.online/): Free finance calculators, scam checker, live market rates and simple money guides to earn, save and invest smarter. Powered by Vydra.
+- [Free Money Calculators - GlobalMoney](https://globalmoney.online/calculators.html): Free EMI, salary tax, loan, future money, monthly savings and budget business calculators. No signup needed.
+- [Scam Checker - Check Any Link, Number or Message | GlobalMoney](https://globalmoney.online/scam-check.html): Paste any link, phone number or message and get a free scam risk score from 0 to 100 before you lose money.
+- [Live Market Rates - Gold, Currency, Crypto | GlobalMoney](https://globalmoney.online/market.html): Check live market rates for gold, currencies and famous crypto coins with source shown below every rate.
+- [About GlobalMoney - Powered by Vydra](https://globalmoney.online/about.html): GlobalMoney helps beginners understand money in simple words with free tools and honest finance guides.
+- [Contact GlobalMoney](https://globalmoney.online/contact.html): Contact the GlobalMoney team by Vydra for questions, corrections and business inquiries.
+- [Login - GlobalMoney](https://globalmoney.online/login.html): Login to your GlobalMoney account.
+- [Create Free Account - GlobalMoney](https://globalmoney.online/signup.html): Create a free GlobalMoney account to save your calculator results and money goals.
+
+## Free Tools
+- [EMI Calculator](https://globalmoney.online/calculators.html): Monthly installment for home, car and personal loans.
+- [Salary and Tax Calculator](https://globalmoney.online/calculators.html): Take-home salary after tax.
+- [Loan Calculator](https://globalmoney.online/calculators.html): Total loan cost with interest.
+- [Future Money Calculator](https://globalmoney.online/calculators.html): How savings grow with compound growth.
+- [Monthly Savings Calculator](https://globalmoney.online/calculators.html): How much to save monthly for a goal.
+- [Budget Business Finder](https://globalmoney.online/calculators.html): Business ideas for $0, $100, $1000 and $10000 budgets.
+- [Scam Checker](https://globalmoney.online/scam-check.html): Paste a link, number or message, get a risk score from 0 to 100.
+
+## Guides
+- [How to Make Money Online for Beginners | GlobalMoney](https://globalmoney.online/blog/make-money-online.html): Real ways beginners can start making money online with no investment, step by step with honest warnings.
+- [How to Make Money with AI Tools | GlobalMoney](https://globalmoney.online/blog/make-money-with-ai.html): Use AI tools to earn from writing, design, video and freelancing, with beginner steps and real examples.
+- [Passive Income Ideas That Actually Work | GlobalMoney](https://globalmoney.online/blog/passive-income-ideas.html): Passive income ideas for beginners, what they cost, how long they take and which ones to avoid.
+- [How to Save Money Every Month | GlobalMoney](https://globalmoney.online/blog/how-to-save-money.html): Simple saving system for small income, budget rules, emergency fund steps and common money leaks.
+- [Investing for Beginners - Start Small, Grow Slow | GlobalMoney](https://globalmoney.online/blog/invest-for-beginners.html): Beginner investing guide, risk levels, diversification and mistakes that lose money.
+- [Crypto for Beginners - Safety First | GlobalMoney](https://globalmoney.online/blog/crypto-for-beginners.html): Crypto basics in simple words, PKR examples, risk warnings, no guaranteed profit and never share your seed phrase.
+- [Business Ideas by Budget - $0, $100, $1000, $10000 | GlobalMoney](https://globalmoney.online/blog/business-by-budget.html): Find a business idea by your budget, from zero investment to $10000, with cost and profit reality.
+- [Rich Habits - Daily Habits of Wealthy People | GlobalMoney](https://globalmoney.online/blog/rich-habits.html): Money habits rich people follow daily and how beginners can copy them with small income.
+- [How to Identify Scam Websites | GlobalMoney](https://globalmoney.online/blog/scam-websites.html): Warning signs of fake earning and investment websites and how to check any site before paying.
+- [Freelancing on Upwork and Fiverr for Beginners | GlobalMoney](https://globalmoney.online/blog/freelance-upwork-fiverr.html): Start freelancing on Upwork and Fiverr, profile, gig, first order and payment safety guide.
+
+## Company
+- Brand: GlobalMoney
+- Powered by: Vydra
+- Website: https://globalmoney.online/
+- Sitemap: https://globalmoney.online/sitemap.xml

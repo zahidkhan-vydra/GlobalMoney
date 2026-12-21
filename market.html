@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Market Rates - Gold, Dollar, Crypto | GlobalMoney</title>
+<meta name="description" content="Live market rates in one place. Gold, silver, oil, dollar and currencies in PKR, Bitcoin, Ethereum, and world indices. Check rates before you buy or sell."><meta name="keywords" content="live market rates, gold rate today, dollar rate in pkr, bitcoin price, world indices"><meta name="author" content="GlobalMoney Team"><meta name="robots" content="index,follow"><link rel="canonical" href="https://globalmoney.online/market.html"><meta property="og:title" content="Live Market Rates - Gold, Dollar, Crypto | GlobalMoney"><meta property="og:description" content="Live market rates in one place. Gold, silver, oil, dollar and currencies in PKR, Bitcoin, Ethereum, and world indices. Check rates before you buy or sell."><meta property="og:type" content="website"><meta property="og:url" content="https://globalmoney.online/market.html"><meta property="og:site_name" content="GlobalMoney"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Live Market Rates - Gold, Dollar, Crypto | GlobalMoney"><meta name="twitter:description" content="Live market rates in one place. Gold, silver, oil, dollar and currencies in PKR, Bitcoin, Ethereum, and world indices. Check rates before you buy or sell.">
+
+
+
+<!-- GlobalMoney SEO schema --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Live Market Rates - Gold, Dollar, Crypto | GlobalMoney", "url": "https://globalmoney.online/market.html", "description": "Live market rates in one place. Gold, silver, oil, dollar and currencies in PKR, Bitcoin, Ethereum, and world indices. Check rates before you buy or sell.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "GlobalMoney", "url": "https://globalmoney.online/", "email": "vydratechnologies@gmail.com", "parentOrganization": {"@type": "Organization", "name": "VYDRA TECHNOLOGIES"}}}</script><meta name="theme-color" content="#0A2E1F"><link rel="stylesheet" href="css/style.css"><link rel="dns-prefetch" href="https://open.er-api.com"><link rel="dns-prefetch" href="https://data-asg.goldprice.org"></head><body>
+<header><div class="container nav">
+<div><a class="logo" href="index.html"><span class="noimg-icon" role="img" aria-label="GlobalMoney logo, globe with growth arrow">🌐</span>Global<b>Money</b></a><div class="tagline">Think Rich, Grow Rich</div></div>
+<button id="menuBtn" onclick="toggleMenu()">Menu</button>
+<nav class="main" id="mainNav">
+<a href="index.html">Home</a><a class="active" href="market.html">Market</a><a href="about.html">About</a><a href="calculators.html">Calculators</a><a href="scam-check.html">Scam Check</a><a href="contact.html">Contact</a>
+<span id="authLinks" style="display:flex;gap:8px"><a href="login.html">Login</a><a href="signup.html">Signup</a></span>
+<span id="userArea" style="display:none;gap:8px;align-items:center"><span id="userName"></span><button class="btn" onclick="doLogout()" style="padding:8px 14px;font-size:14px">Logout</button></span>
+</nav></div></header>
+<div class="ticker" id="marketTicker" aria-label="Moving market ticker"></div>
+<main class="container">
+<section class="section"><h1>Live Market <span>Rates</span></h1>
+<p class="small" id="googleStatus">Loading live rates...</p><p class="small" id="googleUpdated"></p>
+<button class="btn" onclick="fetchGoogleRates()">Refresh Market</button>
+<p class="source-line">Source: Google Finance, Petrol Manual Update</p></section>
+
+<section class="section"><h2>World <span>Indices</span></h2><div class="rate-grid">
+<div class="rate"><small>S&amp;P 500</small><b>Saved</b><span class="src">Google Finance</span></div>
+<div class="rate"><small>Nasdaq</small><b>Saved</b><span class="src">Google Finance</span></div>
+<div class="rate"><small>Dow Jones</small><b>Saved</b><span class="src">Google Finance</span></div>
+<div class="rate"><small>KSE-100 Pakistan</small><b>Saved</b><span class="src">Google Finance</span></div>
+<div class="rate"><small>FTSE 100</small><b>Saved</b><span class="src">Google Finance</span></div>
+<div class="rate"><small>Nikkei 225</small><b>Saved</b><span class="src">Google Finance</span></div>
+</div></section>
+
+<section class="section"><h2>Currencies <span>in PKR</span></h2><div class="rate-grid">
+<div class="rate"><small>Dollar USD/PKR</small><b data-google-rate="dollarPKR">Rs 278.50</b><span class="src" id="src-dollarPKR">Saved</span></div>
+<div class="rate"><small>Euro EUR/PKR</small><b data-google-rate="euroPKR">Saved</b><span class="src" id="src-euroPKR">Saved</span></div>
+<div class="rate"><small>Pound GBP/PKR</small><b data-google-rate="poundPKR">Saved</b><span class="src" id="src-poundPKR">Saved</span></div>
+<div class="rate"><small>Dirham AED/PKR</small><b data-google-rate="dirhamPKR">Saved</b><span class="src" id="src-dirhamPKR">Saved</span></div>
+<div class="rate"><small>Riyal SAR/PKR</small><b data-google-rate="riyalPKR">Saved</b><span class="src" id="src-riyalPKR">Saved</span></div>
+</div><p class="source-line">Source: Google Finance</p></section>
+
+<section class="section"><h2>Commodities</h2><div class="rate-grid">
+<div class="rate"><small>Gold Per Tola</small><b data-google-rate="goldPerTola">Rs 285,000</b><span class="src" id="src-goldPerTola">Saved</span></div>
+<div class="rate"><small>Silver Per Tola</small><b data-google-rate="silverPerTola">Saved</b><span class="src" id="src-silverPerTola">Saved</span></div>
+<div class="rate"><small>Crude Oil</small><b>Saved</b><span class="src">Google Finance</span></div>
+<div class="rate"><small>Petrol Per Litre</small><b data-google-rate="petrolPerLitre">Rs 262.30</b><span class="src" id="src-petrolPerLitre">Manual</span></div>
+</div><p class="source-line">Source: Google Finance, Petrol Manual Update</p></section>
+
+<section class="section"><h2>Crypto</h2><div class="rate-grid">
+<div class="rate"><small>Bitcoin BTC</small><b data-google-rate="bitcoinUSD">Saved</b><span class="src" id="src-bitcoinUSD">Saved</span></div>
+<div class="rate"><small>Ethereum ETH</small><b data-google-rate="ethereumUSD">Saved</b><span class="src" id="src-ethereumUSD">Saved</span></div>
+</div><p class="source-line">Source: Google Finance</p></section>
+</main>
+<footer><div class="container">
+<p><a href="index.html">Home</a> | <a href="market.html">Market</a> | <a href="about.html">About</a> | <a href="calculators.html">Calculators</a> | <a href="scam-check.html">Scam Check</a> | <a href="contact.html">Contact</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms</a> | <a href="disclaimer.html">Disclaimer</a></p>
+<p>Powered by Vydra - VYDRA TECHNOLOGIES</p>
+</div></footer>
+<button id="chatBtn" onclick="toggleChat()">Chat</button>
+<div id="chatBox"><div id="chatHead">GlobalMoney AI Assistant<br><small>Powered by Vydra - Think Rich, Grow Rich</small></div><div id="chatMsgs"></div>
+<div id="chatInputRow"><input id="chatInput" type="text" placeholder="Ask about saving, scam, loan..."><button onclick="sendChat()">Send</button></div></div>
+<script defer src="js/rates.js"></script>
+<script defer src="js/daily-tip.js"></script>
+<script src="js/main.js"></script>
+<script defer src="js/chatbot.js"></script>
+<script defer src="js/auth.js"></script>
+<script defer src="js/google-rates.js"></script>
+<script defer src="js/ticker.js"></script>
+</body></html>

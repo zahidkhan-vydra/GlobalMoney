@@ -1,0 +1,318 @@
+GLOBALMONEY OPEN GRAPH TAGS
+Har page ke <head> mein usi page wala block paste karo.
+Bing code milne par YOUR_BING_CODE ki jagah apna code likho.
+
+===== index.html (Home) =====
+<title>GlobalMoney - Think Rich, Grow Rich</title>
+<meta name="description" content="Free finance calculators, scam checker, live market rates and simple money guides to earn, save and invest smarter. Powered by Vydra.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="GlobalMoney - Think Rich, Grow Rich">
+<meta property="og:description" content="Free finance calculators, scam checker, live market rates and simple money guides to earn, save and invest smarter. Powered by Vydra.">
+<meta property="og:url" content="https://globalmoney.online/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GlobalMoney - Think Rich, Grow Rich">
+<meta name="twitter:description" content="Free finance calculators, scam checker, live market rates and simple money guides to earn, save and invest smarter. Powered by Vydra.">
+
+===== calculators.html =====
+<title>Free Money Calculators - GlobalMoney</title>
+<meta name="description" content="Free EMI, salary tax, loan, future money, monthly savings and budget business calculators. No signup needed.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/calculators.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Free Money Calculators - GlobalMoney">
+<meta property="og:description" content="Free EMI, salary tax, loan, future money, monthly savings and budget business calculators. No signup needed.">
+<meta property="og:url" content="https://globalmoney.online/calculators.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Money Calculators - GlobalMoney">
+<meta name="twitter:description" content="Free EMI, salary tax, loan, future money, monthly savings and budget business calculators. No signup needed.">
+
+===== scam-check.html =====
+<title>Scam Checker - Check Any Link, Number or Message | GlobalMoney</title>
+<meta name="description" content="Paste any link, phone number or message and get a free scam risk score from 0 to 100 before you lose money.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/scam-check.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Scam Checker - Check Any Link, Number or Message | GlobalMoney">
+<meta property="og:description" content="Paste any link, phone number or message and get a free scam risk score from 0 to 100 before you lose money.">
+<meta property="og:url" content="https://globalmoney.online/scam-check.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scam Checker - Check Any Link, Number or Message | GlobalMoney">
+<meta name="twitter:description" content="Paste any link, phone number or message and get a free scam risk score from 0 to 100 before you lose money.">
+
+===== market.html =====
+<title>Live Market Rates - Gold, Currency, Crypto | GlobalMoney</title>
+<meta name="description" content="Check live market rates for gold, currencies and famous crypto coins with source shown below every rate.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/market.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Live Market Rates - Gold, Currency, Crypto | GlobalMoney">
+<meta property="og:description" content="Check live market rates for gold, currencies and famous crypto coins with source shown below every rate.">
+<meta property="og:url" content="https://globalmoney.online/market.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Live Market Rates - Gold, Currency, Crypto | GlobalMoney">
+<meta name="twitter:description" content="Check live market rates for gold, currencies and famous crypto coins with source shown below every rate.">
+
+===== about.html =====
+<title>About GlobalMoney - Powered by Vydra</title>
+<meta name="description" content="GlobalMoney helps beginners understand money in simple words with free tools and honest finance guides.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/about.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="About GlobalMoney - Powered by Vydra">
+<meta property="og:description" content="GlobalMoney helps beginners understand money in simple words with free tools and honest finance guides.">
+<meta property="og:url" content="https://globalmoney.online/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About GlobalMoney - Powered by Vydra">
+<meta name="twitter:description" content="GlobalMoney helps beginners understand money in simple words with free tools and honest finance guides.">
+
+===== contact.html =====
+<title>Contact GlobalMoney</title>
+<meta name="description" content="Contact the GlobalMoney team by Vydra for questions, corrections and business inquiries.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/contact.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Contact GlobalMoney">
+<meta property="og:description" content="Contact the GlobalMoney team by Vydra for questions, corrections and business inquiries.">
+<meta property="og:url" content="https://globalmoney.online/contact.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact GlobalMoney">
+<meta name="twitter:description" content="Contact the GlobalMoney team by Vydra for questions, corrections and business inquiries.">
+
+===== login.html =====
+<title>Login - GlobalMoney</title>
+<meta name="description" content="Login to your GlobalMoney account.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/login.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Login - GlobalMoney">
+<meta property="og:description" content="Login to your GlobalMoney account.">
+<meta property="og:url" content="https://globalmoney.online/login.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Login - GlobalMoney">
+<meta name="twitter:description" content="Login to your GlobalMoney account.">
+
+===== signup.html =====
+<title>Create Free Account - GlobalMoney</title>
+<meta name="description" content="Create a free GlobalMoney account to save your calculator results and money goals.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/signup.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Create Free Account - GlobalMoney">
+<meta property="og:description" content="Create a free GlobalMoney account to save your calculator results and money goals.">
+<meta property="og:url" content="https://globalmoney.online/signup.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Create Free Account - GlobalMoney">
+<meta name="twitter:description" content="Create a free GlobalMoney account to save your calculator results and money goals.">
+
+===== privacy-policy.html =====
+<title>Privacy Policy - GlobalMoney</title>
+<meta name="description" content="How GlobalMoney collects, uses and protects your data.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/privacy-policy.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Privacy Policy - GlobalMoney">
+<meta property="og:description" content="How GlobalMoney collects, uses and protects your data.">
+<meta property="og:url" content="https://globalmoney.online/privacy-policy.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy - GlobalMoney">
+<meta name="twitter:description" content="How GlobalMoney collects, uses and protects your data.">
+
+===== terms.html =====
+<title>Terms of Use - GlobalMoney</title>
+<meta name="description" content="Terms and conditions for using GlobalMoney tools and guides.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/terms.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Terms of Use - GlobalMoney">
+<meta property="og:description" content="Terms and conditions for using GlobalMoney tools and guides.">
+<meta property="og:url" content="https://globalmoney.online/terms.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Terms of Use - GlobalMoney">
+<meta name="twitter:description" content="Terms and conditions for using GlobalMoney tools and guides.">
+
+===== disclaimer.html =====
+<title>Disclaimer - GlobalMoney</title>
+<meta name="description" content="GlobalMoney content is education only, not financial advice. Always verify before investing.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/disclaimer.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Disclaimer - GlobalMoney">
+<meta property="og:description" content="GlobalMoney content is education only, not financial advice. Always verify before investing.">
+<meta property="og:url" content="https://globalmoney.online/disclaimer.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Disclaimer - GlobalMoney">
+<meta name="twitter:description" content="GlobalMoney content is education only, not financial advice. Always verify before investing.">
+
+===== blog/make-money-online.html =====
+<title>How to Make Money Online for Beginners | GlobalMoney</title>
+<meta name="description" content="Real ways beginners can start making money online with no investment, step by step with honest warnings.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/make-money-online.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="How to Make Money Online for Beginners | GlobalMoney">
+<meta property="og:description" content="Real ways beginners can start making money online with no investment, step by step with honest warnings.">
+<meta property="og:url" content="https://globalmoney.online/blog/make-money-online.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Make Money Online for Beginners | GlobalMoney">
+<meta name="twitter:description" content="Real ways beginners can start making money online with no investment, step by step with honest warnings.">
+
+===== blog/make-money-with-ai.html =====
+<title>How to Make Money with AI Tools | GlobalMoney</title>
+<meta name="description" content="Use AI tools to earn from writing, design, video and freelancing, with beginner steps and real examples.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/make-money-with-ai.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="How to Make Money with AI Tools | GlobalMoney">
+<meta property="og:description" content="Use AI tools to earn from writing, design, video and freelancing, with beginner steps and real examples.">
+<meta property="og:url" content="https://globalmoney.online/blog/make-money-with-ai.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Make Money with AI Tools | GlobalMoney">
+<meta name="twitter:description" content="Use AI tools to earn from writing, design, video and freelancing, with beginner steps and real examples.">
+
+===== blog/passive-income-ideas.html =====
+<title>Passive Income Ideas That Actually Work | GlobalMoney</title>
+<meta name="description" content="Passive income ideas for beginners, what they cost, how long they take and which ones to avoid.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/passive-income-ideas.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Passive Income Ideas That Actually Work | GlobalMoney">
+<meta property="og:description" content="Passive income ideas for beginners, what they cost, how long they take and which ones to avoid.">
+<meta property="og:url" content="https://globalmoney.online/blog/passive-income-ideas.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Passive Income Ideas That Actually Work | GlobalMoney">
+<meta name="twitter:description" content="Passive income ideas for beginners, what they cost, how long they take and which ones to avoid.">
+
+===== blog/how-to-save-money.html =====
+<title>How to Save Money Every Month | GlobalMoney</title>
+<meta name="description" content="Simple saving system for small income, budget rules, emergency fund steps and common money leaks.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/how-to-save-money.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="How to Save Money Every Month | GlobalMoney">
+<meta property="og:description" content="Simple saving system for small income, budget rules, emergency fund steps and common money leaks.">
+<meta property="og:url" content="https://globalmoney.online/blog/how-to-save-money.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Save Money Every Month | GlobalMoney">
+<meta name="twitter:description" content="Simple saving system for small income, budget rules, emergency fund steps and common money leaks.">
+
+===== blog/invest-for-beginners.html =====
+<title>Investing for Beginners - Start Small, Grow Slow | GlobalMoney</title>
+<meta name="description" content="Beginner investing guide, risk levels, diversification and mistakes that lose money.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/invest-for-beginners.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Investing for Beginners - Start Small, Grow Slow | GlobalMoney">
+<meta property="og:description" content="Beginner investing guide, risk levels, diversification and mistakes that lose money.">
+<meta property="og:url" content="https://globalmoney.online/blog/invest-for-beginners.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Investing for Beginners - Start Small, Grow Slow | GlobalMoney">
+<meta name="twitter:description" content="Beginner investing guide, risk levels, diversification and mistakes that lose money.">
+
+===== blog/crypto-for-beginners.html =====
+<title>Crypto for Beginners - Safety First | GlobalMoney</title>
+<meta name="description" content="Crypto basics in simple words, PKR examples, risk warnings, no guaranteed profit and never share your seed phrase.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/crypto-for-beginners.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Crypto for Beginners - Safety First | GlobalMoney">
+<meta property="og:description" content="Crypto basics in simple words, PKR examples, risk warnings, no guaranteed profit and never share your seed phrase.">
+<meta property="og:url" content="https://globalmoney.online/blog/crypto-for-beginners.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Crypto for Beginners - Safety First | GlobalMoney">
+<meta name="twitter:description" content="Crypto basics in simple words, PKR examples, risk warnings, no guaranteed profit and never share your seed phrase.">
+
+===== blog/business-by-budget.html =====
+<title>Business Ideas by Budget - $0, $100, $1000, $10000 | GlobalMoney</title>
+<meta name="description" content="Find a business idea by your budget, from zero investment to $10000, with cost and profit reality.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/business-by-budget.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Business Ideas by Budget - $0, $100, $1000, $10000 | GlobalMoney">
+<meta property="og:description" content="Find a business idea by your budget, from zero investment to $10000, with cost and profit reality.">
+<meta property="og:url" content="https://globalmoney.online/blog/business-by-budget.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Business Ideas by Budget - $0, $100, $1000, $10000 | GlobalMoney">
+<meta name="twitter:description" content="Find a business idea by your budget, from zero investment to $10000, with cost and profit reality.">
+
+===== blog/rich-habits.html =====
+<title>Rich Habits - Daily Habits of Wealthy People | GlobalMoney</title>
+<meta name="description" content="Money habits rich people follow daily and how beginners can copy them with small income.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/rich-habits.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Rich Habits - Daily Habits of Wealthy People | GlobalMoney">
+<meta property="og:description" content="Money habits rich people follow daily and how beginners can copy them with small income.">
+<meta property="og:url" content="https://globalmoney.online/blog/rich-habits.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rich Habits - Daily Habits of Wealthy People | GlobalMoney">
+<meta name="twitter:description" content="Money habits rich people follow daily and how beginners can copy them with small income.">
+
+===== blog/scam-websites.html =====
+<title>How to Identify Scam Websites | GlobalMoney</title>
+<meta name="description" content="Warning signs of fake earning and investment websites and how to check any site before paying.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/scam-websites.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="How to Identify Scam Websites | GlobalMoney">
+<meta property="og:description" content="Warning signs of fake earning and investment websites and how to check any site before paying.">
+<meta property="og:url" content="https://globalmoney.online/blog/scam-websites.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Identify Scam Websites | GlobalMoney">
+<meta name="twitter:description" content="Warning signs of fake earning and investment websites and how to check any site before paying.">
+
+===== blog/freelance-upwork-fiverr.html =====
+<title>Freelancing on Upwork and Fiverr for Beginners | GlobalMoney</title>
+<meta name="description" content="Start freelancing on Upwork and Fiverr, profile, gig, first order and payment safety guide.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://globalmoney.online/blog/freelance-upwork-fiverr.html">
+<meta name="msvalidate.01" content="YOUR_BING_CODE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalMoney">
+<meta property="og:title" content="Freelancing on Upwork and Fiverr for Beginners | GlobalMoney">
+<meta property="og:description" content="Start freelancing on Upwork and Fiverr, profile, gig, first order and payment safety guide.">
+<meta property="og:url" content="https://globalmoney.online/blog/freelance-upwork-fiverr.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Freelancing on Upwork and Fiverr for Beginners | GlobalMoney">
+<meta name="twitter:description" content="Start freelancing on Upwork and Fiverr, profile, gig, first order and payment safety guide.">
