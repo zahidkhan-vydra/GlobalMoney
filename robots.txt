@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zahidkhan-vydra.github.io/GlobalMoney/sitemap.xml
