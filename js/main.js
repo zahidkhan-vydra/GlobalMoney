@@ -1,0 +1,3 @@
+// js/main.js - HARDENED
+function toggleMenu(){try{var n=document.getElementById('mainNav');if(n)n.classList.toggle('open');}catch(e){console.log('toggleMenu',e.message);}}
+function filterArticles(){try{var inp=document.getElementById('searchInput');var q=inp?(inp.value||'').toLowerCase():'';document.querySelectorAll('[data-search]').forEach(function(card){var t=(card.getAttribute('data-search')||'').toLowerCase();card.style.display=(!q||t.includes(q))?'':'none';});var no=document.getElementById('noResults');if(no){var visible=Array.from(document.querySelectorAll('[data-search]')).some(function(c){return c.style.display!=='none';});no.style.display=visible?'none':'block';}}catch(e){console.log('filterArticles',e.message);}}
